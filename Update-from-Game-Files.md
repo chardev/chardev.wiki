@@ -18,6 +18,6 @@ Navigate to the extracted *Interface* Folder and convert the contents of the Fol
 
 [Populate](https://github.com/chardev/chardev/wiki/Populate-the-database-using-CJT) the locale/temporary database using the Chardev Java Tools (CJT).
 
-Run the *php/tools/desc_buster.php* script locally, to expand the spell descriptions, and update the table *chardev_cataclysm_static.chardev_item_stats* using CJT.
+Run the *php/tools/desc_buster.php* script locally, to expand the spell descriptions, and update the tables *chardev_item_stats* and *chardev_itemset_stats* in the *chardev_cataclysm_static* Database using CJT.
 
 Finally dump *chardev_cataclysm_static*, the master *chardev_cataclysm* and all locale databases, and upload them onto the server. Update the servers database.
