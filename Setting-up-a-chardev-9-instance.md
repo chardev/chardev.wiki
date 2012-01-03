@@ -17,7 +17,7 @@ mysql -uroot < database/schemas/chardev_user.sql
 
 ## Populate the database
 
-### Enchants and item enchantments
+### Enchants and item random enchantments
 
 ```none
 mysql -uroot < database/dumps/chardev_cataclysm_static.sql
