@@ -1,13 +1,6 @@
 # Chardev Profile Interface
 
-This page describes the chardev profile interface and the representation of character profiles. Each character profile consists of the actual character and additional meta data. As chardev is written in JavaScript with a PHP/mySQL back-end, data is represented using JSON. The character profile is defined as follows.
-
-```
-{  
-    'character': character_representation,  
-    'meta_data': meta_data  
-}  
-```
+This page describes the chardev profile interface and the representation of character profiles. Each character profile consists of the actual character and additional meta data. As chardev is written in JavaScript with a PHP/mySQL back-end, data is represented using JSON.
 
 ## Character representation
 
@@ -59,4 +52,4 @@ The character itself is basically an array. In the following a path notation is 
 ```
 
 ## How to retrieve character profiles
-Send a HTTP GET Request to `http://chardev.org/php/interface/profiles/get_profile.php?id=profile_id`, where profile_id is the ID of the profile you want to retrieve.
+Send a HTTP GET Request to `http://chardev.org/api/profile.php?id=PROFILEID`, where PROFILEID is the numeric identifier of the profile you want to retrieve.
