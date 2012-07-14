@@ -39,7 +39,7 @@ The character itself is basically an array. In the following a path notation is 
 3/       Glyphs  
 3/i/     Glyph ref to GlyphProperties  
 
-4/       Selected talent tree  
+4/       Selected specialisation
 
 5/       Primary professions  
 5/1      First primary profession, ref to SkillLine  
