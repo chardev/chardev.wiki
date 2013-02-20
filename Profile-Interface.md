@@ -32,7 +32,9 @@ The character itself is basically an array. In the following a path notation is 
          or to ItemRandomSuffix if negative  
 
 1/i/7/   List of additional enchants (e.g. Engineering)  
-1/i/7/j/ Enchant, ref to SpellItemEnchantment table  
+1/i/7/j/ Enchant, ref to SpellItemEnchantment table
+
+1/i/8    [Optional] Upgrade level, assume 0 if not set (Added: 20.02.2013)
 
 2/       Talent point distribution  
 
